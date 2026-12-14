@@ -1,0 +1,11 @@
+*.exe
+*.pdb
+*.zip
+*.log
+.vs/
+bin/
+obj/
+tab*.png
+smoke.txt
+check.txt
+error.txt

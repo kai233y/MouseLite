@@ -1,0 +1,6 @@
+MouseLite 0.2 (2026-12-13) is distributed under GNU GPL version 3. See LICENSE.
+HID protocol, model identification, setting codes and key mappings adapted from G-Helper by seerge and contributors.
+https://github.com/seerge/g-helper/tree/ddece35f5cb3b19b46ad88db1e06d3db036f511f/app/Peripherals
+Upstream files: Mouse/AsusMouse.cs, Mouse/Models/HarpeAceAimLab.cs, PeripheralsProvider.cs.
+Changes: standalone Windows HID transport, Aim Lab-only model, settings validation and readback, independent WPF/notification area UI. No warranty.
+
